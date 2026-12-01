@@ -63,12 +63,15 @@ http://filex.me.uk:8080/live/khan1422/khan1422/1369004.m3u8
 http://filex.me.uk:8080/live/khan1422/khan1422/1369002.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX2hvqX48lcUJGZasl4Nc1NEruAXOmd4CFHMlUH_pU-A&s=10", TEN SPORTS HD 1
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX2hvqX48lcUJGZasl4Nc1NEruAXOmd4CFHMlUH_pU-A&s=10", TEN SPORTS HD 2
 https://tapmadlive.akamaized.net/tapmadold/tensports.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX2hvqX48lcUJGZasl4Nc1NEruAXOmd4CFHMlUH_pU-A&s=10", TEN SPORTS HD 2
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX2hvqX48lcUJGZasl4Nc1NEruAXOmd4CFHMlUH_pU-A&s=10", TEN SPORTS HD 3
 http://filex.me.uk:8080/live/khan1422/khan1422/52106.m3u8
 
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX2hvqX48lcUJGZasl4Nc1NEruAXOmd4CFHMlUH_pU-A&s=10", TEN SPORTS HD 2
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX2hvqX48lcUJGZasl4Nc1NEruAXOmd4CFHMlUH_pU-A&s=10", TEN SPORTS HD 4
 http://filex.me.uk:8080/live/khan1422/khan1422/247171.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://ethnicchannels.com/images/channeldetail/ten-cricket/tencricket-final.jpg", TEN CRICKET
@@ -84,7 +87,8 @@ https://superp4.xyz:80/live/GTD412371CVUFYU/MiC43BG8P3/510487.ts
 https://rgkkw.live:443/live/1Aoen7elp5/IgMJ60tmAa/87460.ts
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/PTV_Sports.png/250px-PTV_Sports.png", PTV SPORTS HD 1
-http://filex.me.uk:8080/live/khan1422/khan1422/453434.m3u8
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/PTV_Sports.png/250px-PTV_Sports.png", PTV SPORTS HD 2
 http://filex.me.uk:8080/live/khan1422/khan1422/250211.m3u8
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/PTV_Sports.png/250px-PTV_Sports.png", PTV SPORTS HD 3
@@ -96,8 +100,11 @@ http://filex.me.uk:8080/live/khan1422/khan1422/52080.m3u8
 http://filex.me.uk:8080/live/khan1422/khan1422/955667.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLWQ8RZyUbkyQmobT7TNMiqZ7YsSy1m0I-R2t21XZ2PA&s=10", A SPORTS HD 1
+https://live.msnetworks.net/a-sports/master.m3u8
+
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLWQ8RZyUbkyQmobT7TNMiqZ7YsSy1m0I-R2t21XZ2PA&s=10", A SPORTS HD 2
 http://filex.me.uk:8080/live/khan1422/khan1422/190767.m3u8
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLWQ8RZyUbkyQmobT7TNMiqZ7YsSy1m0I-R2t21XZ2PA&s=10", A SPORTS HD 1
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLWQ8RZyUbkyQmobT7TNMiqZ7YsSy1m0I-R2t21XZ2PA&s=10", A SPORTS HD 3
 http://filex.me.uk:8080/live/khan1422/khan1422/247168.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SOLH SPORTS
@@ -130,6 +137,11 @@ http://filex.me.uk:8080/live/khan1422/khan1422/955659.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",STAR SPORTS 3
 http://filex.me.uk:8080/live/khan1422/khan1422/846950.m3u8
+
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",EUROSPORTS HD
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814&
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",HUB SPORTS 1
 http://besttvlive.xyz/live/4T1UQRS3R5ZHADD/v2UN44DvV6/1090647.m3u8
