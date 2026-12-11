@@ -1,4 +1,4 @@
-#EXTM3U
+ #EXTM3U
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",STARZPLAY CRICKET 2
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
@@ -39,17 +39,11 @@ http://filex.me.uk:8080/live/khan1422/khan1422/250199.m3u8
 #EXTINF:-1 tvg-id="FoxCricket.au" tvg-name="Fox Sports 501 FHD" tvg-logo="https://i.ibb.co/hvxssSM/Fox-Cricket-501.png" group-title="Khan14 Sports",Fox Sports 501 FHD
 http://filex.me.uk:8080/live/khan1422/khan1422/247166.m3u8
 
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SKY 2 NZ
-http://filex.me.uk:8080/live/khan1422/khan1422/1339631.m3u8
-
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",WILLOW HD
-http://filex.me.uk:8080/live/khan1422/khan1422/52109.m3u8
-
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",WILLOW 2 HD
-http://filex.me.uk:8080/live/khan1422/khan1422/970119.m3u8
-
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SUPER SPORTS CRICKET
 http://filex.me.uk:8080/live/khan1422/khan1422/53044.m3u8
+
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SKY 2 NZ
+http://filex.me.uk:8080/live/khan1422/khan1422/1339631.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ", STAR 4K
 http://filex.me.uk:8080/live/khan1422/khan1422/966306.m3u8
@@ -57,14 +51,20 @@ http://filex.me.uk:8080/live/khan1422/khan1422/966306.m3u8
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ", CRICBUZZ
 http://filex.me.uk:8080/live/khan1422/khan1422/451415.m3u8
 
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ", CRICBUZZ 1
+http://cf.saleem.xyz:80/live/b04d0d459aeb/f2d29070b1/339925.ts
+
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="", CRICBUZZ 2
 http://filex.me.uk:8080/live/khan1422/khan1422/1342651.m3u8
 
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",WILLOW HD
+http://filex.me.uk:8080/live/khan1422/khan1422/52109.m3u8
+
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",WILLOW 2 HD
+http://filex.me.uk:8080/live/khan1422/khan1422/970119.m3u8 
+
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="", DD SPORTS HD
 http://filex.me.uk:8080/live/khan1422/khan1422/911450.m3u8
-
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",TNT SPORTS 3
-http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:AD:17:0E&stream=894979&extension=ts&play_token=bnLT3acXiT
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",ZEE ZEST HD 
 http://filex.me.uk:8080/live/khan1422/khan1422/1345166.m3u8
