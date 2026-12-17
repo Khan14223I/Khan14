@@ -19,7 +19,10 @@ https://cdn01khi-n.tamashaweb.com:8087/appcast/SA-vs-Eng-2026-27-svod-abr/playli
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034891540x302.jpg ",SA VS ENG
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
-#EXTINF:-1 group-title="TAPMAD" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028593540x302.jpg",BIGG BASH 2026/27
+#EXTINF:-1 group-title="TAPMAD" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028593540x302.jpg",AUS VS NZ
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",BIG BASH LEAGUE 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SKY SPORTS CRICKET AQ
@@ -29,14 +32,9 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796885079540x302.jpg ",IND VS SL 2nd ODI 
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796886647540x302.jpg ",IND VS SL ENG
-https://trade-pottery-scholarship-paying.trycloudflare.com/proxy/SFlex-IndVsSri-2ndODI-English-FHD/master.m3u8
-
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796886647540x302.jpg ",IND VS SL HIN
-https://trade-pottery-scholarship-paying.trycloudflare.com/proxy/SFlex-IndVsSri-2ndODI-Hindi-FHD/master.m3u8
  
 #EXTINF:-1 tvg-id="Willow" tvg-logo="https://i.ibb.co/25LyH5D/20240727-041020.png" group-title="Khan14 Sports", WILLOW HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -72,11 +70,6 @@ http://filex.me.uk:8080/live/khan1422/khan1422/52109.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",WILLOW 2 HD
 http://filex.me.uk:8080/live/khan1422/khan1422/970119.m3u8 
-
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",DD SPORTS 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e13ae85417414468842cf8de441822af:978d6d696c8b097bc86e7b92b9e43c96
-https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="", DD SPORTS HD
 http://filex.me.uk:8080/live/khan1422/khan1422/911450.m3u8
