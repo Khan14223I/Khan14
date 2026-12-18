@@ -19,14 +19,22 @@ https://cdn01khi-n.tamashaweb.com:8087/appcast/SA-vs-Eng-2026-27-svod-abr/playli
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034891540x302.jpg ",SA VS ENG
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SKY SPORTS CRICKET AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SKY MAIN EVENT 4K
+https://sflex.fun/SFlex-StarShare/581305.m3u8
+
+#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SKY MAIN EVENT 4K
+https://sflex.fun/SFlex-StarShare/384215.m3u8
+
 #EXTINF:-1 group-title="TAPMAD" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028593540x302.jpg",AUS VS NZ
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",BIG BASH LEAGUE 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
-#EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SKY SPORTS CRICKET AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",FANCODE 2
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -48,7 +56,7 @@ http://filex.me.uk:8080/live/khan1422/khan1422/250199.m3u8
 http://filex.me.uk:8080/live/khan1422/khan1422/247166.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SUPER SPORTS CRICKET
-http://filex.me.uk:8080/live/khan1422/khan1422/53044.m3u8
+https://sflex.fun/SFlex-StarShare/158442.m3u8
 
 #EXTINF:-1 group-title="Khan14 Sports" tvg-logo=" ",SKY 2 NZ
 http://filex.me.uk:8080/live/khan1422/khan1422/1339631.m3u8
